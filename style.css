@@ -1,0 +1,277 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fc;
+    color: #26334d;
+    line-height: 1.6;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    background-color: #ffffff;
+    padding: 18px 7%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: #0756b8;
+    font-size: 23px;
+}
+
+nav div {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #34445f;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #0875df;
+}
+
+
+/* APRESENTAÇÃO */
+
+.apresentacao {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #e4efff, #f2eaff);
+}
+
+.apresentacao h1 {
+    font-size: 38px;
+    color: #123b79;
+    margin-bottom: 12px;
+}
+
+.apresentacao p {
+    font-size: 17px;
+    color: #52627c;
+}
+
+
+/* FERRAMENTAS */
+
+#ferramentas {
+    padding: 50px 7%;
+}
+
+#ferramentas > h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #123b79;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+
+/* CARTÕES */
+
+.card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    border-top: 4px solid #0875df;
+}
+
+.card h3 {
+    color: #123b79;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #65738a;
+    margin-bottom: 20px;
+}
+
+
+/* FORMULÁRIOS */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+    color: #34445f;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    background-color: #ffffff;
+}
+
+input:focus {
+    border-color: #0875df;
+    box-shadow: 0 0 0 2px rgba(8, 117, 223, 0.12);
+}
+
+
+/* BOTÕES */
+
+button {
+    background-color: #0756b8;
+    color: #ffffff;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #06428c;
+    transform: translateY(-2px);
+}
+
+
+/* RESULTADOS */
+
+#resultado-desconto,
+#resultado-parcelas,
+#resultado-investimento,
+#resultado-despesas {
+    margin-top: 18px;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #e9f3ff;
+    color: #123b79;
+    font-weight: bold;
+}
+
+
+/* LISTA DE DESPESAS */
+
+.card h4 {
+    margin-top: 20px;
+    color: #123b79;
+}
+
+#lista-despesas {
+    list-style: none;
+    margin-top: 10px;
+}
+
+#lista-despesas li {
+    padding: 10px;
+    margin-bottom: 8px;
+    background-color: #f1f5fb;
+    border-radius: 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+
+/* SOBRE O PROJETO */
+
+#sobre {
+    background-color: #e7effc;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+#sobre h2 {
+    color: #123b79;
+    margin-bottom: 12px;
+}
+
+#sobre p {
+    max-width: 650px;
+    margin: auto;
+    color: #52627c;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    background-color: #0756b8;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav div {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .apresentacao {
+        padding: 45px 18px;
+    }
+
+    .apresentacao h1 {
+        font-size: 29px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    #ferramentas {
+        padding: 35px 5%;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
