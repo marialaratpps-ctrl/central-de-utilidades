@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Central de Utilidades</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2>▦ Central de Utilidades</h2>
+
+            <div>
+                <a href="#inicio">Início</a>
+                <a href="#ferramentas">Ferramentas</a>
+                <a href="#sobre">Sobre</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="apresentacao">
+            <h1>Central de Utilidades</h1>
+
+            <p>
+                Ferramentas simples e práticas para
+                resolver situações do dia a dia.
+            </p>
+        </section>
+
+        <section id="ferramentas">
+
+            <h2>Minhas Ferramentas</h2>
+
+            <div class="container">
+
+                <!-- CALCULADORA DE DESCONTOS -->
+
+                <article class="card">
+                    <h3>Calculadora de Descontos</h3>
+
+                    <p>Descubra quanto você economiza em uma compra.</p>
+
+                    <form id="form-desconto">
+
+                        <label for="preco-original">
+                            Preço original (R$)
+                        </label>
+
+                        <input type="number" id="preco-original"
+                        min="0.01" step="0.01" required>
+
+                        <label for="percentual-desconto">
+                            Desconto (%)
+                        </label>
+
+                        <input type="number" id="percentual-desconto"
+                        min="0" max="100" step="0.01" required>
+
+                        <button type="submit">
+                            Calcular Desconto
+                        </button>
+
+                    </form>
+
+                    <div id="resultado-desconto" aria-live="polite"></div>
+                </article>
+
+
+                <!-- CALCULADORA DE PARCELAS -->
+
+                <article class="card">
+                    <h3>Calculadora de Parcelas</h3>
+
+                    <p>Calcule o valor das parcelas de uma compra.</p>
+
+                    <form id="form-parcelas">
+
+                        <label for="valor-compra">
+                            Valor total da compra (R$)
+                        </label>
+
+                        <input type="number" id="valor-compra"
+                        min="0.01" step="0.01" required>
+
+                        <label for="quantidade-parcelas">
+                            Quantidade de parcelas
+                        </label>
+
+                        <input type="number" id="quantidade-parcelas"
+                        min="1" step="1" required>
+
+                        <button type="submit">
+                            Calcular Parcelas
+                        </button>
+
+                    </form>
+
+                    <div id="resultado-parcelas" aria-live="polite"></div>
+                </article>
+
+
+                <!-- SIMULADOR DE INVESTIMENTOS -->
+
+                <article class="card">
+                    <h3>Simulador de Investimentos</h3>
+
+                    <p>Simule o crescimento de um investimento.</p>
+
+                    <form id="form-investimento">
+
+                        <label for="investimento-inicial">
+                            Investimento inicial (R$)
+                        </label>
+
+                        <input type="number" id="investimento-inicial"
+                        min="0" step="0.01" required>
+
+                        <label for="aporte-mensal">
+                            Aporte mensal (R$)
+                        </label>
+
+                        <input type="number" id="aporte-mensal"
+                        min="0" step="0.01" required>
+
+                        <label for="taxa-rendimento">
+                            Taxa de rendimento mensal (%)
+                        </label>
+
+                        <input type="number" id="taxa-rendimento"
+                        min="0" step="0.01" required>
+
+                        <label for="periodo-investimento">
+                            Período (meses)
+                        </label>
+
+                        <input type="number" id="periodo-investimento"
+                        min="1" step="1" required>
+
+                        <button type="submit">
+                            Simular Investimento
+                        </button>
+
+                    </form>
+
+                    <div id="resultado-investimento" aria-live="polite"></div>
+                </article>
+
+
+                <!-- DIVISOR DE DESPESAS -->
+
+                <article class="card">
+                    <h3>Divisor de Despesas</h3>
+
+                    <p>Descubra quanto cada pessoa deverá pagar.</p>
+
+                    <form id="form-despesas">
+
+                        <label for="descricao-despesa">
+                            Descrição da despesa
+                        </label>
+
+                        <input type="text" id="descricao-despesa"
+                        placeholder="Ex: Alimentação" required>
+
+                        <label for="valor-despesa">
+                            Valor da despesa (R$)
+                        </label>
+
+                        <input type="number" id="valor-despesa"
+                        min="0.01" step="0.01" required>
+
+                        <button type="submit">
+                            Adicionar Despesa
+                        </button>
+
+                    </form>
+
+                    <h4>Despesas cadastradas</h4>
+
+                    <ul id="lista-despesas"></ul>
+
+                    <label for="quantidade-pessoas">
+                        Quantidade de pessoas
+                    </label>
+
+                    <input type="number" id="quantidade-pessoas"
+                    min="1" step="1" required>
+
+                    <button type="button" id="dividir-despesas">
+                        Dividir Despesas
+                    </button>
+
+                    <div id="resultado-despesas" aria-live="polite"></div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre o Projeto</h2>
+
+            <p>
+                A Central de Utilidades é um projeto desenvolvido
+                para aplicar conhecimentos de programação Web
+                utilizando HTML, CSS e JavaScript.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Central de Utilidades</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
